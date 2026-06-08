@@ -1,0 +1,17 @@
+{
+  "model": "Model 4: Diet -> AA Retention -> Blood -> Body (chain)",
+  "n_cases": 116,
+  "gof": 0.2425,
+  "path_coefficients": {
+    "diet -> aa_retention": 0.3254,
+    "aa_retention -> blood_biochemistry": -0.3233,
+    "blood_biochemistry -> body_composition": 0.4198
+  },
+  "r_squared": {
+    "aa_retention": 0.1059,
+    "blood_biochemistry": 0.1045,
+    "body_composition": 0.1762,
+    "diet": 0.0
+  },
+  "outer_loadings": {}
+}

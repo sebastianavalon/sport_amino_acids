@@ -1,0 +1,22 @@
+{
+  "model": "Model 3: Diet -> AA Retention -> {Blood, Body}, Blood -> Body",
+  "n_cases": 116,
+  "gof": 0.242,
+  "path_coefficients": {
+    "diet -> aa_retention": 0.3158,
+    "aa_retention -> blood_biochemistry": -0.3251,
+    "aa_retention -> body_composition": -0.0314,
+    "blood_biochemistry -> body_composition": 0.4128
+  },
+  "r_squared": {
+    "aa_retention": 0.0998,
+    "blood_biochemistry": 0.1057,
+    "body_composition": 0.1798,
+    "diet": 0.0
+  },
+  "outer_loadings": {
+    "": {
+      "": 0.7479
+    }
+  }
+}

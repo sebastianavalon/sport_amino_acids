@@ -1,0 +1,11 @@
+manuscript/
+results/
+data/
+*.docx
+*.xlsx
+*.csv
+*.tsv
+*.txt
+*.png
+*.pdf
+*.zip
